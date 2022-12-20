@@ -1,0 +1,1 @@
+## Mambo is an Apache Spark application framework for implementing streaming and batch data pipelines.
