@@ -13,7 +13,7 @@ Some examples of what you can easily do with Mambo:
 - Automatically merge into slowly changing dimensions (Type 1 and 2, and bi-temporal)
 - Insert custom DataFrame transformation logic for executing complex business rules
 
-## Available Components
+## Available Processors
 
 ### Generate
 **GenerateDataset** - generate a dataset that is useful for testing
